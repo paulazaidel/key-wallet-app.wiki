@@ -1,5 +1,3 @@
-# KeyWallet Schedule and Roadmap
-
 ## Schedule
 
 Release  | Time Frame
